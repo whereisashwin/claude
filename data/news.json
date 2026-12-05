@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-04T17:51:11.822Z",
+  "updatedAt": "2026-12-05T00:48:31.201Z",
   "count": 120,
   "relevantCount": 51,
-  "spicyCount": 8,
+  "spicyCount": 11,
   "spiceThreshold": 5,
   "categories": [
     "Visas & Migration",
@@ -29,6 +29,7 @@
     "Australia cost of living relief budget"
   ],
   "sources": [
+    "7NEWS",
     "ABC News",
     "ABC News & Headlines – Australian Broadcasting Corporation",
     "AFR",
@@ -37,18 +38,18 @@
     "Australian Conveyancer",
     "Australian Industry Group",
     "CommBank",
+    "Crown World Mobility",
     "Domain",
-    "GistReel",
+    "Ethos Migration Lawyers",
+    "Fragomen",
+    "Global Advisory Experts",
     "Legal 500",
     "MacroBusiness",
     "Market Index",
-    "Medianet News Hub",
     "Mining.com",
+    "Newland Chase",
     "News.com.au",
     "News24",
-    "Nine.com.au",
-    "Politico",
-    "Property Update",
     "PwC Australia",
     "Real Estate",
     "SBS",
@@ -56,27 +57,150 @@
     "Sydney Morning Herald",
     "The Australian",
     "The Conversation",
+    "The Economic Times",
     "The Guardian",
     "The New Daily",
     "The Nightly",
-    "The West Australian",
     "Time Out Worldwide",
     "William Buck Australia",
-    "Wisevoter",
-    "Yahoo Finance Australia"
+    "Yahoo Finance Australia",
+    "Yahoo News Australia"
   ],
   "items": [
     {
-      "title": "Australia keeps 185,000 permanent migration places for 2026–2027",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42N0JMeEJSNTFwUF9qT2t5N1h2OGZJVmF1R2Z5UjZPZHhnTFNOanVyZW5fa1oxYS16aTZvY0VWLUlzbEpCaFBIQklDZ2MxV3pmVktuX1Q3czNDQVRTUFU2UWlmT1hidEdBTl81TS1HcVhCREU1cDVrT19fRQ?oc=5",
-      "source": "GistReel",
-      "publishedAt": "2026-12-04T12:29:15.000Z",
-      "summary": "",
+      "title": "Owner of $8m property found guilty of breaking teenagers' fishing rods",
+      "url": "https://www.abc.net.au/news/2026-12-05/taylor-point-owner-audrius-macernis-guilty-wilful-damage/107465394",
+      "source": "ABC News",
+      "publishedAt": "2026-12-05T00:29:24.000Z",
+      "summary": "Two boys have told a court how they were confronted after sneaking onto a privately owned coastal headland to go fishing. The owner of Taylor Point, in Far North Queensland, denied snapping their rods in frustration, but he was found guilty after a trial.",
       "categories": [
-        "Visas & Migration"
+        "Housing"
       ],
       "relevant": true,
-      "score": 1,
+      "score": 7,
+      "spicy": true
+    },
+    {
+      "title": "Woolworths warns customers to brace for scams after data breach",
+      "url": "https://www.abc.net.au/news/2026-12-05/woolworths-warns-of-scam-attacks-after-customers-data-leaked/107465300",
+      "source": "ABC News",
+      "publishedAt": "2026-12-04T23:23:10.000Z",
+      "summary": "The head of Woolworths has apologised for a major cyber attack that experts say could rank among Australia's largest data breaches.",
+      "categories": [],
+      "relevant": false,
+      "score": 6,
+      "spicy": false
+    },
+    {
+      "title": "Museum 'pause' on frontier violence exhibition labelled 'censorship'",
+      "url": "https://www.abc.net.au/news/2026-12-05/muliti-million-dollar-frontier-violence-exhibition-axed/107457200",
+      "source": "ABC News",
+      "publishedAt": "2026-12-04T22:05:42.000Z",
+      "summary": "After six years and $2.5 million in research, an exhibition on frontier violence has been abruptly shelved amid political intrigue and claims of censorship at the Queensland Museum.",
+      "categories": [],
+      "relevant": false,
+      "score": 7,
+      "spicy": false
+    },
+    {
+      "title": "He is Australia's bad boy of boxing, but he wants support against 'the Devil'",
+      "url": "https://www.abc.net.au/news/2026-12-05/michael-zerafa-boxing-wbo-world-title-fight-yoenli-hernandez/107465156",
+      "source": "ABC News",
+      "publishedAt": "2026-12-04T21:23:15.000Z",
+      "summary": "Love him or hate him, Michael Zerafa knows you are going to want to watch him fight, especially if he can beat Yoenli Hernández for the WBO middleweight world title.",
+      "categories": [],
+      "relevant": false,
+      "score": 4,
+      "spicy": false
+    },
+    {
+      "title": "NSW social housing waiting list hits record high of 73,000 households",
+      "url": "https://www.abc.net.au/news/2026-12-05/social-housing-waiting-list-record-nsw/107443872",
+      "source": "ABC News",
+      "publishedAt": "2026-12-04T20:32:30.000Z",
+      "summary": "Sarah Macrae spent three years rebuilding her life in a western NSW rental. Now she lives under a 9pm curfew, without her dogs, as the state's social housing queue set a record in October.",
+      "categories": [
+        "Housing"
+      ],
+      "relevant": true,
+      "score": 4,
+      "spicy": false
+    },
+    {
+      "title": "As the tearing down of Victoria's Treaty nears, elders watch in shock",
+      "url": "https://www.abc.net.au/news/2026-12-05/vic-treaty-repeal-jess-wilson-aboriginal-elders-respond/107461716",
+      "source": "ABC News",
+      "publishedAt": "2026-12-04T20:24:29.000Z",
+      "summary": "As Victorian Premier Jess Wilson follows through on her pledge to dismantle the state's Treaty, many elders who have lived through the pain of family removals and segregation are watching on in grief and despair.",
+      "categories": [],
+      "relevant": false,
+      "score": 8,
+      "spicy": false
+    },
+    {
+      "title": "Jess Wilson prepares Victorians for potholes as she starts new role",
+      "url": "https://www.abc.net.au/news/2026-12-05/victorian-politics-analysis-liberal-premier-jess-wilson/107463640",
+      "source": "ABC News",
+      "publishedAt": "2026-12-04T19:32:18.000Z",
+      "summary": "The state's first millennial premier seems committed to getting on with the job but acknowledges she only has a four-year lease on the votes that propelled her to victory.",
+      "categories": [],
+      "relevant": false,
+      "score": 4,
+      "spicy": false
+    },
+    {
+      "title": "Worst still to come as 40C heat returns to southern states this weekend",
+      "url": "https://www.abc.net.au/news/2026-12-05/heatwave-weather-intensifies-across-australia/107463152",
+      "source": "ABC News",
+      "publishedAt": "2026-12-04T19:20:41.000Z",
+      "summary": "This week has already delivered maximums as much as 18C above average across Australia.",
+      "categories": [],
+      "relevant": false,
+      "score": 4,
+      "spicy": false
+    },
+    {
+      "title": "Arrest of Dezi Freeman's alleged network shatters enigma around fugitive",
+      "url": "https://www.abc.net.au/news/2026-12-05/dezi-freeman-accused-arrests-shatter-enigma-around-fugitive/107461864",
+      "source": "ABC News",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "summary": "Eight arrests across Australia have revealed what police allege unfolded during killer Dezi Freeman's months on the run.",
+      "categories": [],
+      "relevant": false,
+      "score": 4,
+      "spicy": false
+    },
+    {
+      "title": "Journalist Colleen Egan believed convicted murderer when few others did",
+      "url": "https://www.abc.net.au/news/2026-12-05/mark-of-a-murderer-colleen-egan-andrew-mallard-simon-rochford/107405638",
+      "source": "ABC News",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "summary": "In 2006, Australia was transfixed by the news Perth man Andrew Mallard had spent almost 12 years in jail for a murder he didn't commit. The country eventually moved on — the reporter who broke the story never did.",
+      "categories": [],
+      "relevant": false,
+      "score": 4,
+      "spicy": false
+    },
+    {
+      "title": "Bondi was always the image of a bronzed, carefree Australia. Now it represents something else",
+      "url": "https://www.smh.com.au/politics/federal/bondi-was-always-the-image-of-a-bronzed-carefree-australia-now-it-represents-something-else-20261205-p61ips.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal",
+      "source": "Sydney Morning Herald",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "summary": "Almost a year since an antisemitic terrorist attack on the shores of Australia’s most famous beach, the country has engaged in an uncomfortable examination of itself.",
+      "categories": [],
+      "relevant": false,
+      "score": 4,
+      "spicy": false
+    },
+    {
+      "title": "‘Can’t leave this vacuum to be filled by One Nation’: Teal party raises $2.3 million in a week",
+      "url": "https://www.smh.com.au/politics/federal/can-t-leave-this-vacuum-to-be-filled-by-one-nation-teal-party-raises-2-3-million-in-a-week-20261205-p61jh9.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal",
+      "source": "Sydney Morning Herald",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "summary": "As independents failed to win seats at the Victorian election, Community Strong is pitching itself as the movement’s best option.",
+      "categories": [],
+      "relevant": false,
+      "score": 11,
       "spicy": false
     },
     {
@@ -87,7 +211,18 @@
       "summary": "A man has been charged with causing public nuisance after allegedly lunging at Australian actor Chris Hemsworth during a red carpet film event on the Gold Coast.",
       "categories": [],
       "relevant": false,
-      "score": 4,
+      "score": 3,
+      "spicy": false
+    },
+    {
+      "title": "Aussies to brace for tough new year as Treasurer Jim Chalmers signals no more cost-of-living help ahead of Christmas",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNDkyaEp0ZGdmeWJXazJxYjRjV054SVgyREFDWTd2ZzJlWmJQNG5yeTZkcWUxVElvN083Qkw5Z1duOW41NkVJY3lWS1NJMXV0OUVGaDc0djFXMG1OOGtJQ2ZScUpQZ2RMQW5PLURVeHpPeUEtMHdBbmZPUXRvNDRya0g4YzFBMHNLWVRuSDJYU3YweW9RaFRVTnFBV253eFdyU01XTHBHM3VGcEYxYk1JeFFGOVczbDlrd21wOVlYNlNYQ3FaQzJqU2JSS1dnWTdoOWpMUGNDaUFaWXlQOWZCTkNvdFpsMWRuMTQ4SE55SEMwT0FvdWp30gH8AUFVX3lxTE01b3p6NHlTU1QtRC14OUFkREpOT3lMcVpFZzFhSnVYb2lkR0Nic2lOUXlPREpxNmxKR2luWWNnWWduNnJseHYxTGN6M05Nemk0TW80ajlPTkVYX1k3VjdLYW9YZEd4ZHByWDJvbExXbUlMWEZJOE5ucms0R3IzZ3pyY2tKeHNFX1g4TUliMHFvMlMxYy1zLUhPdG1xUmw0WDM2Wm1HWmQyUFRkcmVRb19SN0NiaTRHclloNS1kaXdqTWlNTXFzdmRvdGdBdWtCUE1CYlhObG5qTkRFSjZHWEhyR1dfZXI0NDI5czJwNDllVkFjSTc3YzYwOUJhdw?oc=5",
+      "source": "7NEWS",
+      "publishedAt": "2026-12-04T11:25:00.000Z",
+      "summary": "",
+      "categories": [],
+      "relevant": false,
+      "score": 3,
       "spicy": false
     },
     {
@@ -98,18 +233,7 @@
       "summary": "",
       "categories": [],
       "relevant": false,
-      "score": 1,
-      "spicy": false
-    },
-    {
-      "title": "Data centre boss wants rules rewritten after plan defeat",
-      "url": "https://www.abc.net.au/news/2026-12-04/cdc-data-centre-hazelmere/107462558",
-      "source": "ABC News",
-      "publishedAt": "2026-12-04T07:50:56.000Z",
-      "summary": "The CEO of CDC, one of Australia's biggest data centre companies, is calling for the state to review rules that allowed a panel to reject its $337 million Hazelmere project.",
-      "categories": [],
-      "relevant": false,
-      "score": 9,
+      "score": 0,
       "spicy": false
     },
     {
@@ -120,18 +244,7 @@
       "summary": "Big Hits looks at notable drill intercepts reported to the ASX this week, led by thick NT lithium from Core, rich copper-gold from AIC in Queensland and Normandy’s WA gold corridor.",
       "categories": [],
       "relevant": false,
-      "score": 4,
-      "spicy": false
-    },
-    {
-      "title": "Paterson dares Labor to test hate speech laws after zero charges",
-      "url": "https://www.abc.net.au/news/2026-12-04/paterson-hate-speech-law-challenge-afp-zero-charges/107462924",
-      "source": "ABC News",
-      "publishedAt": "2026-12-04T05:52:31.000Z",
-      "summary": "Shadow defence minister James Paterson has challenged the Albanese government to test existing hate speech laws in court, stopping short of committing the Coalition to backing changes to close legal loopholes.",
-      "categories": [],
-      "relevant": false,
-      "score": 4,
+      "score": 3,
       "spicy": false
     },
     {
@@ -172,17 +285,6 @@
       "spicy": true
     },
     {
-      "title": "Can Victoria just abandon Treaty? Here's what legal experts say",
-      "url": "https://www.abc.net.au/news/2026-12-04/jess-wilson-victoria-treaty-repeal-plan-legal-experts/107460952",
-      "source": "ABC News",
-      "publishedAt": "2026-12-04T04:26:33.000Z",
-      "summary": "Legal experts say Premier Jess Wilson's proposal to repeal a modern treaty is unusual and unprecedented, while the state's Aboriginal leaders argue the agreement will hold even if the government scraps the laws that underpin it.",
-      "categories": [],
-      "relevant": false,
-      "score": 5,
-      "spicy": false
-    },
-    {
       "title": "Woolworths data breach has the potential to be largest in Australian history",
       "url": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
       "source": "ABC News",
@@ -204,17 +306,6 @@
       ],
       "relevant": true,
       "score": 0,
-      "spicy": false
-    },
-    {
-      "title": "Beachgoers urged vigilance after suspected blue-ringed octopus bite",
-      "url": "https://www.abc.net.au/news/2026-12-04/swimmer-treated-after-suspected-blue-ringed-octopus-bite/107461600",
-      "source": "ABC News",
-      "publishedAt": "2026-12-04T03:43:48.000Z",
-      "summary": "A 19-year-old woman has been discharged from hospital after a suspected blue-ringed octopus bite on a NSW Central Coast beach.",
-      "categories": [],
-      "relevant": false,
-      "score": 3,
       "spicy": false
     },
     {
@@ -279,17 +370,6 @@
       "spicy": true
     },
     {
-      "title": "Bondi attack victim's final wish comes true as he is buried in Israel",
-      "url": "https://www.abc.net.au/news/2026-12-04/bondi-attack-victim-ruvien-morrison-reburied-in-jerusalem/107460074",
-      "source": "ABC News",
-      "publishedAt": "2026-12-03T21:05:34.000Z",
-      "summary": "Under a winter storm, family, friends and members of the Australian community rebury Ruvien Morrison, one of the heroes and victims of the Bondi terror attack, at a sacred cemetery in Israel.",
-      "categories": [],
-      "relevant": false,
-      "score": 3,
-      "spicy": false
-    },
-    {
       "title": "One Nation’s embattled general manager quits after weeks of turmoil",
       "url": "https://www.smh.com.au/politics/federal/one-nation-s-embattled-general-manager-quits-after-weeks-of-turmoil-20261204-p61jq2.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal",
       "source": "Sydney Morning Herald",
@@ -342,6 +422,17 @@
       "source": "ABC News",
       "publishedAt": "2026-12-03T19:07:20.000Z",
       "summary": "A re-elected NSW Labor government would commit $500 million to expand timber plantations while bringing native forest logging to an end within the next term of government.",
+      "categories": [],
+      "relevant": false,
+      "score": 6,
+      "spicy": false
+    },
+    {
+      "title": "$22bn revenue hit to deepen Treasurer’s deficits",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVFZNTkJPWElxanNqRTA1TVVNYTE1NzdHcEdJSUs1YnQ4endMdlpVODhQRk1zSnplX0xHSXhQaWJwZkZ5WUR0V0s3dDJrTDJnMkZQMTd5TFZGVHlYOGJWR2ZxTURhY3VKajFEM2praUZRTmZ0X3AxMEJYQnBNME1UT0JYaXRJX0ZiQ1JXamwzTVo0LUIwVWVIelRUX05waVRmbWVVT3JjTUlnS2xmZm1WdGhTSWM0Y2huajRxRGxYVE1mRXJrVTJJZmwwTzNDZDJMMTlGbE5PaGhGb0hWQTBLekdYLVFUYzE2dFdaUHVaYw?oc=5",
+      "source": "The Australian",
+      "publishedAt": "2026-12-03T18:49:00.000Z",
+      "summary": "",
       "categories": [],
       "relevant": false,
       "score": 6,
@@ -418,15 +509,17 @@
       "spicy": false
     },
     {
-      "title": "$22bn revenue hit to deepen Treasurer’s deficits",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVFZNTkJPWElxanNqRTA1TVVNYTE1NzdHcEdJSUs1YnQ4endMdlpVODhQRk1zSnplX0xHSXhQaWJwZkZ5WUR0V0s3dDJrTDJnMkZQMTd5TFZGVHlYOGJWR2ZxTURhY3VKajFEM2praUZRTmZ0X3AxMEJYQnBNME1UT0JYaXRJX0ZiQ1JXamwzTVo0LUIwVWVIelRUX05waVRmbWVVT3JjTUlnS2xmZm1WdGhTSWM0Y2huajRxRGxYVE1mRXJrVTJJZmwwTzNDZDJMMTlGbE5PaGhGb0hWQTBLekdYLVFUYzE2dFdaUHVaYw?oc=5",
-      "source": "The Australian",
+      "title": "Taxes soar to near record high, but Chalmers warns of downturn",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVliczVtUXdZbk9TZzQyZXpMeFlrbzlMd081VkxxQUtvRUFnMUxGM2FCbUhwY0pmdFNZcW5kRXZ0R1B4T3E3T29iZG5HbFF2R2d3NEtnRGZ1N3dHM1k3bEJWZGF2ODA4dG9QOUZoYnZZVTRJdC1pd2gyNDhwSlRqdV8wcVpUcFhBcUxkNHdBQzFjbVEwajlCN241eEs5Z1N2Z3JrQWNVZy12YWtfRmkzbmd3?oc=5",
+      "source": "AFR",
       "publishedAt": "2026-12-03T11:30:00.000Z",
       "summary": "",
-      "categories": [],
-      "relevant": false,
-      "score": 6,
-      "spicy": false
+      "categories": [
+        "Tax"
+      ],
+      "relevant": true,
+      "score": 7,
+      "spicy": true
     },
     {
       "title": "Short-term gain, long-term pain as budget bottom line deteriorates",
@@ -461,17 +554,6 @@
       "categories": [],
       "relevant": false,
       "score": 3,
-      "spicy": false
-    },
-    {
-      "title": "Divisive laws overhauling Queensland’s industrial relations laws passed",
-      "url": "https://www.abc.net.au/news/2026-12-03/qld-industrial-relations-laws-pass/107457924",
-      "source": "ABC News",
-      "publishedAt": "2026-12-03T07:54:04.000Z",
-      "summary": "The controversial overhaul of industrial relations laws has been the subject of fierce opposition by unions, who this week gave the LNP an ultimatum; pass the laws and face a two-year war.",
-      "categories": [],
-      "relevant": false,
-      "score": 5,
       "spicy": false
     },
     {
@@ -588,6 +670,17 @@
       "spicy": false
     },
     {
+      "title": "Minimum Salary Changes Announced",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80UnB1R0JGS05lRXlqSTlJVEIzZnhwc3AxWTlwaU8yVERVM0UzV2s0WTRlVnVTLXVUazVfdHB1Yi1UWS1TZloyTWVFSFJxaTl4bXQ0S3RwX3VpMXBEU0xydlpYOUN3YW5wbHV4dHE5NkExZm9IN1ZrZTJfdw?oc=5",
+      "source": "Fragomen",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "summary": "",
+      "categories": [],
+      "relevant": false,
+      "score": 0,
+      "spicy": false
+    },
+    {
       "title": "Migration cuts could cost budget billions of dollars",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVGI2ajZobGNLRFhSdzNoU1BRdDZPNlB0Sk5UTEpCS3RQX2FNVlVvcDAzakhIcmNXTjNPc0YtbTZXYnlERS11T3JmcWxvX2VTNEtPMURtQlRMaTl0TktuZHB0eUJnclNiLXowOV9xR3hGc1RfU3g3NXNmZ1VDeExndGQwS0NjX3ZvM2IwaHBxcU9hUHBkTVZzVmczaTdiZmJzX3BMSGhOMjI?oc=5",
       "source": "AFR",
@@ -598,19 +691,6 @@
       ],
       "relevant": true,
       "score": 5,
-      "spicy": false
-    },
-    {
-      "title": "Budget Office Models Cost of Migration Cuts",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWFViVDBMbWo4SFVCVm1jWlVFaVZERHlUQkc1UmtUWDc1Z0c1ZHo4V3lxT1kwMXlDM3BsRFE3Nk9wcnRiVmpiN0ZURTN3LVBIbnNVbDd4T1RLOWtIN1N3N1M1Y0FKcDMtN3JBTVlVeXd3YWlhSjZsZUJyYVVpc3Bib2NjX2VHMFdFMEI1ZUhn?oc=5",
-      "source": "Wisevoter",
-      "publishedAt": "2026-12-02T06:34:55.000Z",
-      "summary": "",
-      "categories": [
-        "Visas & Migration"
-      ],
-      "relevant": true,
-      "score": 2,
       "spicy": false
     },
     {
@@ -633,19 +713,6 @@
       "categories": [],
       "relevant": false,
       "score": 10,
-      "spicy": false
-    },
-    {
-      "title": "Coalition wades back into climate wars with two taboo words",
-      "url": "https://www.smh.com.au/politics/federal/coalition-wades-back-into-climate-wars-with-two-taboo-words-20261202-p61irq.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal",
-      "source": "Sydney Morning Herald",
-      "publishedAt": "2026-12-02T00:19:47.000Z",
-      "summary": "Andrew Bragg’s mention of “emissions reduction” comes at a time when the Coalition has retreated on decarbonisation following years of acrimony dating back to the carbon tax.",
-      "categories": [
-        "Tax"
-      ],
-      "relevant": true,
-      "score": 3,
       "spicy": false
     },
     {
@@ -672,31 +739,6 @@
       ],
       "relevant": true,
       "score": 3,
-      "spicy": false
-    },
-    {
-      "title": "There’s a catch holding One Nation back and it gives Albanese reason for hope",
-      "url": "https://www.smh.com.au/politics/federal/what-the-genuine-shock-of-this-election-was-and-the-deeper-divide-that-will-give-albanese-hope-20261202-p61ipd.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal",
-      "source": "Sydney Morning Herald",
-      "publishedAt": "2026-12-01T18:00:00.000Z",
-      "summary": "Despite the end of the Labor-Liberal duopoly, Pauline Hanson’s populist movement is stuck in no man’s land between the minor and major parties.",
-      "categories": [],
-      "relevant": false,
-      "score": 3,
-      "spicy": false
-    },
-    {
-      "title": "Australia faces worsening rental crunch as negative gearing changes spark landlord exodus",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONm5rSHRQSVVsNzBTeW5JM296TkNraGJJNVlQVFZQUUQ5OGZJZDdUaVNfZ3BLcUI4LVNNUlFtYm9QMHdKbTZHZnNZamp4NU5TQ0prYmFrRi1TajlzbE1LbkVkRnhMNi1zYnZ6TXVyeFBxNUp0MGlpVnVaX2FxaU5faHlBNGFxd0ZJWFpTWFhqZnZGaDdVR0tOOHZJei1lZ0xwNmhnUTIzemlHTktUT3pCdXlUS0VfaEdPUUtyMDNuQU10OGs?oc=5",
-      "source": "Real Estate",
-      "publishedAt": "2026-12-01T17:08:51.000Z",
-      "summary": "",
-      "categories": [
-        "Tax",
-        "Housing"
-      ],
-      "relevant": true,
-      "score": 4,
       "spicy": false
     },
     {
@@ -750,17 +792,6 @@
       "spicy": false
     },
     {
-      "title": "WA bleeding money as expenses surge 11.2 per cent",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNHZraDdreEF2YWNSZlM2ZngwcVU0TnI3MndYLXBkZUFIZmlVbGtXOXpnOF9paElSdkNGWmhMc1huc3NaeEwxRG9qNkktYlFnM1pYREl6aW9xSTVjTXdZOHpLX19GSWtRSlBkdkx3MkhkbTFaQl9mUTFlaDZOcDY5ZTRzYVBXOF9yNlhleDVVWGZfMkhHUzhfeWtyeHgwdGxhSTdDT1hsbUtjd29DLWM3TjFrekwxR0hXWmZwUTVmQXh3Y2NNV2g3VzRaRjhpa0F0TU5QYzRMLU95Nld4WnA5a1NJYnZFUkNSUGVpTFFwYjVoUQ?oc=5",
-      "source": "The West Australian",
-      "publishedAt": "2026-11-30T11:29:00.000Z",
-      "summary": "",
-      "categories": [],
-      "relevant": false,
-      "score": 5,
-      "spicy": false
-    },
-    {
       "title": "This will be the largest property downturn in 50+ years, says Morgan Stanley",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb2VubkpqY0dmandod3BOSktKUjh0QVNUQzdGMkZmUlU5bDJnT3AxeUpyR0VyY1lWODBLcUFybl84bFhJTHVGbGpxN3lyN3ZlMW1TQVpWVFZNZU1qeURxeUhzUlVRci1ZV1RYQmZfNGRtT195Z01YV1Rwa0Zyckl6YTMzWG9LRnFfcTRvSUxjd1NFenVYbmljTURQb1Z0R2dlZHVHV1o3VUtFWFg5Zk5j?oc=5",
       "source": "Market Index",
@@ -790,7 +821,7 @@
       "title": "Jim Chalmers’ federal budget tussle to roll into next year after Greens baulk on EVs, R&D",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORW44S2FpajItUUU2aUI1YTl1djY0RnowQ3BkY01DZHh1M1JBSks5NXFvWlBVS242TW50NnJDS3E4NmRVM0xZZ2NnMVJraFU1c3ZFclMxQWJLM3JqbXM4WHNqSTRtOFF6akhGX25hUk9BQ0pPR0g0Q1BjZkswdjlpb19WUTVWMV9TOVF0dUVoY0psY3FvYkNTd2lMSDVSaG12bmRDZ2VxaUpXR3M2b0RRQjh2UzRDY29xQ2thNlNWR0Y?oc=5",
       "source": "AFR",
-      "publishedAt": "2026-11-26T06:45:00.000Z",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
       "summary": "",
       "categories": [],
       "relevant": false,
@@ -943,6 +974,17 @@
       "spicy": true
     },
     {
+      "title": "Sponsoring Skilled Workers Australia: 2026 Guide",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ1lraEhlM0pMOHl3LTRMb2szaXZOdGxxdjVOSlZWMTdLZFVfV2dHM3FtOXg0eG0xLVU4RTRiWEI2UThGdnp1TzhVVE05NER6U3ZYVDdScXhUSjBwZGNYMlJVZ2NUZy1aSER2M3FJVl9EN0lxaXFhN2YxU2pWNFRSV1p2SlpLQjhXaUlmNjdGdjlDNGRsSWUw?oc=5",
+      "source": "Global Advisory Experts",
+      "publishedAt": "2026-11-23T06:42:41.000Z",
+      "summary": "",
+      "categories": [],
+      "relevant": false,
+      "score": 0,
+      "spicy": false
+    },
+    {
       "title": "Chalmers flags slowing growth, warns Australians ‘things might get a bit harder’",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVm5xZVBtajkxS1dnOUdNWTI2VTgxUE9oTEw2MVAtOGJjV1pMaHlVZXBpY0QzUVBjZUhYeWtnYnZDQ0dzaWFBaTJXT0hsdzlOaGxwVnhZM29rSWFnWUttcUNLeGpSZlJ4NkpmazJSeXNDYzlsUUtEMzNjcFNqRm9mbjdaY1U1emV6UHZwYlFlcThhelA2ZmhOb0tmeFN6a3JHLVdRUnhGbWlxcF8wNDRhZUxn?oc=5",
       "source": "The Conversation",
@@ -962,6 +1004,99 @@
       "categories": [],
       "relevant": false,
       "score": 3,
+      "spicy": false
+    },
+    {
+      "title": "PBS medicines to cost no more than $25 until end of decade",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVVlZHg4Z2tRdllUX3ZnM2puUnpWWnNQMTBtLXlwUElGd1NsU3JLN0IwRTVGU010ZDdQOXpCdG85OUlnV1QzSzNIRlh5bWZwU0l4aFhybUxUX01QeWh5aWN6SnFONFowVDhDeXVselpWRUp4dmI3cTZ1NW5qY3hBTkttNHQ0UDl4alJDVm9EUU1GVWtrU1NWZGF1QUdFRWpOWWlJ?oc=5",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "publishedAt": "2026-11-22T08:00:00.000Z",
+      "summary": "",
+      "categories": [
+        "Cost of living"
+      ],
+      "relevant": true,
+      "score": 6,
+      "spicy": true
+    },
+    {
+      "title": "Immigration Lawyer Australia: Worth the Cost in 2026?",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMzNLWVV0TDlieC1GYlBuY3lETHJiN1BGdXR4Y19IQXgxLXpVSlRGLWxnWndHeVY3UDV2VS0wUzlseVNNUFJYSGU4WGQyTXJYemJrTE5WQlVPdmdlRDNjaGVnNEVSTHV3Q2xOeFp1U3FnSFVqUmFWOGZJQ2hiMUN0RUdORjdIWmND?oc=5",
+      "source": "Global Advisory Experts",
+      "publishedAt": "2026-11-22T06:27:33.000Z",
+      "summary": "",
+      "categories": [
+        "Visas & Migration"
+      ],
+      "relevant": true,
+      "score": 0,
+      "spicy": false
+    },
+    {
+      "title": "Sponsor International Students Australia: 2026 Guide",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOUdHTExyYlMzZkdCR2gzV3VMMDU4MUh2UElqcW5wRVJpUDgtUVhFU2Z2Vll0aWV6NTFfRVVwc0lFTVJ1ZXJVZWlka21jeUxIbXRiWWVNWUR2cXJUc2RncjJJMWo1N0FhTHczNWNBel95OG5OdnFBdDc0ckluVzVUbGRORXJwMWJjM0dUZ204NmJiNE1yQ1Z1YVpiOVE2ZlJn?oc=5",
+      "source": "Global Advisory Experts",
+      "publishedAt": "2026-11-22T01:22:32.000Z",
+      "summary": "",
+      "categories": [
+        "Visas & Migration",
+        "Family & Education"
+      ],
+      "relevant": true,
+      "score": 2,
+      "spicy": false
+    },
+    {
+      "title": "Little-known tax move for Aussie homeowners to get back $21,000 a year: 'Matters a lot more'",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdW14XzdTRnNnRUFYbjd2NnFEeUc2RFN5elIzRVNQbElOX1JJTFlEU01rb09LV2NNdFZXYzN4bURRQ290RTd3anh5MGIybWhSNHN2QUkzUlQtdFNpUjJVZ3JhUW9RWnVNNW9jZDJxdFJ6WkhwSW9VaGNtd1lQa25kM2lGQUEwNXVpUUtGcE1QT2U5WmZiNFN0VnRXTVlERmlkdVVFN3RpOFZwNEhxWDNYVkJteUl4SnVIX3NIS1Q3SE1OOE02ejJEOFFOV0Rzb1hoV3c?oc=5",
+      "source": "Yahoo Finance Australia",
+      "publishedAt": "2026-11-21T08:00:00.000Z",
+      "summary": "",
+      "categories": [
+        "Tax",
+        "Housing"
+      ],
+      "relevant": true,
+      "score": 5,
+      "spicy": true
+    },
+    {
+      "title": "Australia's 5 major visa changes in November 2026, from visitor visas to graduate and skilled migration",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORllCMXRGMER4dVhPZ3hMZENKcmt1S29vTGU4dlViVGNoZXc4MU1kSklMNXdOcWVwRHIxcHdQbTBiNjlJbVRZWjduZWNpWGRHYVRxenNPV0xvUGtQMTljSzBkUjNVVGtoOFBsc0xzVVNnTjlrdkVPa1pVb1JCTlk0WENQN09oOXZCYm5ncm53SXBqT3dld1dteGFPX1dxYkpCZzNmS1p5THVJT3JvcHpseFhWcjFoUkh1dVFyd2NVVEtwRGRLZE5WSV9sRDluVTRGSzUxQTZtcXBYck1uS0VfbmhMWkVncXl3eTRidi1pZHE2MFBJVlJ1etIB_gFBVV95cUxNdDdVT3R1aTc2Ynp6Rkc5RDQ0MURESExSdktmZUZ0UzZMcnJlZk45SmYwekRLWTFwczdZSFVVVjJrMWd0amRaTmQ0SXBwczVpZWtrOFpHcVBoeURfODZEMTFaMTNUWG1IdEF0dzNJRWRqR3pvSmtoSDBGclQ3N2VoMmNQZzdvNDBqVFV6QmM5Q0E1ZkZIZzNKb1pZOXI5U05nQnBKbi1MUE1QTWJHTXk5a2VjWHJGVnFjbkpfN1dRREZZck9OamIwNEppaXpqWFgxZEJUdG9sejBzX19pRW12Ulg2VGIwZDl2N2UxeWR5UzZPZERiaHZYNFlwSkRmZw?oc=5",
+      "source": "The Economic Times",
+      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "summary": "",
+      "categories": [
+        "Visas & Migration"
+      ],
+      "relevant": true,
+      "score": 0,
+      "spicy": false
+    },
+    {
+      "title": "Employer-sponsored Visas Take Priority In 2026/27 Migration Program As Regional Allocations Decline",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcTA4Z2lIZldEbW5STVUxRHE1Nk1QT3FLb0lmR01PNVhDWkEzME02UHRnbzA5VmtkUXF0VlNZd1ZpNFkzaFBETjdkQTlIOUJXX2MzNlVfRWFtbGQxaHJoSjMzVzM5bkxESU10YW1ZQTFxNThjTEl2aVNKV2xPSG96TU9LNFhxc2dIZGJwM0F3Y0c5TVFiQ2dyMUltR04yQ284WkVoTkhrUHQtRllEcGpnakV3cUItaHQtWmc1c3FRXzRSdVdOWlltbXFNM2NMYUdyMzl5LUVXME16VjAtanZIMk9WYVNwVDl0TFBYOVlxcw?oc=5",
+      "source": "Legal 500",
+      "publishedAt": "2026-11-19T18:21:10.000Z",
+      "summary": "",
+      "categories": [
+        "Visas & Migration"
+      ],
+      "relevant": true,
+      "score": 0,
+      "spicy": false
+    },
+    {
+      "title": "Training Visa (Subclass 407): Important Changes to Lodgement Rules",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcUx2QjFDS0hzYlNkWE85RkwtYXgzRFN3TE4yZzllZnBudDljVTlBNFNyRWVlS05CYURRczB4S0pobmpUMjR6X0xFWkVHcmVVUEx1dHZvZk4wNlN2Tl96cGtJRWxMbTc4SnFZbVQzNXMxdnczMHFOU3BtNEpNbXRvUGtZaGdtT3hCemFtUUh1NWd6RkNTTUZhM0plRG5fUVZzbHdJX2FpN3MxVUhicnV3WnJPUHJnanAwMVBLdDQ5OWk?oc=5",
+      "source": "Legal 500",
+      "publishedAt": "2026-11-19T15:40:59.000Z",
+      "summary": "",
+      "categories": [
+        "Visas & Migration"
+      ],
+      "relevant": true,
+      "score": 0,
       "spicy": false
     },
     {
@@ -1000,15 +1135,24 @@
       "spicy": false
     },
     {
-      "title": "Push to cut red tape on fringe benefits tax: Chalmers",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVHVFVHUybF80MGZ6Vmpob1hVUlo2Ry1tVUM3UmdwWU1rRmZRWTFvREN0OEVRTnk0Z3ZsRVotS0xrSnZHd3Q3NnBVamR2XzVaZ01Wdlc1cFl4a0V0NjRYTi1PaVJZZTFPLU5BVzhaN2tyVXpuZ3N5bE1WRmpJMmlBVnBKbzJGckg1aml3UXlicXU4dkM3alRNOElUdFY4TFdXX0FyTGVFTXFCaVU5Qm9VZEFKUlpJb2h3?oc=5",
-      "source": "AFR",
-      "publishedAt": "2026-11-17T08:00:00.000Z",
+      "title": "Further changes restricting onshore stay in Australia",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcndxOTRjWFEtS0NaMUpybnZ2b2t4VGRvZFdVNGxlZGVoX01zcE9hSVNMbkNleFVkQ1l1cE5sRElxZGU3aTJ4ZmIwSE43bXE1S3Q5ZFdCeEY5OHVJa2VOSXZZV2VId0FCaHhxWEt5cUpCUUd6UTRqYWp2UWJlZEVNNmZVc3k1dw?oc=5",
+      "source": "Newland Chase",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
       "summary": "",
-      "categories": [
-        "Tax"
-      ],
-      "relevant": true,
+      "categories": [],
+      "relevant": false,
+      "score": 0,
+      "spicy": false
+    },
+    {
+      "title": "Labor to dull pain with cheap drugs",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQLUhLcjBjVHJYcE5lcjNDSTAxeVVXMUNUd3l1enFidm1ZTkZadDV4QkhTbjJ4cVUtRE92N0Nfck95bGhWZ3VJMVhaVGpEZE9KTURfbmVUNDlUU3RqWmFtWG05ZjlCUUxKb2NUNjhzcE9VM3VkSGtfWV9DLU9SSEk3Q3BTOElLUEgxcVU5akhlUl9aZnM2WUFUNkREVjBpRThreDdfekp0NnlwRTdzUEM0aVQzZ096UmotVWM3RkZhMlBxQ1FLX3lnYzM1SXJqaFZOcURqQTNmcmlUTy1adnFxckxVcXFpQUZ5b1FfbGZQQlkxdW1P?oc=5",
+      "source": "The Australian",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "summary": "",
+      "categories": [],
+      "relevant": false,
       "score": 5,
       "spicy": false
     },
@@ -1047,6 +1191,17 @@
       ],
       "relevant": true,
       "score": 0,
+      "spicy": false
+    },
+    {
+      "title": "‘Substantial’: Chalmers to wield axe",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOcU1VTlFmdGlGYm81Sjg3R09zbFU4RWMyX1U1anNBYzRadUVNX0Z3VlFlZWVGanY0QlVPZVBibHY0T1l2RUVoOER3RW1VLTM4YUtrUjd1cDV4U0RYN2lyN2xBc3p4S0hHcFg3N2w2NzA2aS1xeGhZdW1ibDlGRU9pY3RyWDBYQmxpbnhMdjBVR2FGMWhxWGNFMXM1d0tXWXZPVWRQcHhYVmhaNUxSZDZYTlk4SlU2RkdxNnotaU9WVmtCamlNdm5WZDhrdWRyQlJsaFRlaWFGM0ZtZ1Azd25oRFQtUUhJWm9oT1RMcENuYlFwUGNRbmNsUDNlVkhpYVhTMExBb19ORW1sdy03OVpGNEtuc3lTNW9x0gGeAkFVX3lxTE1RSi1Xc1ZuQ0lDbElScW9Bd3ZNX2sySGdsRHdMQWR2Qy1YWE1KVktlRTNYTklTcUlEc3hzbkVzY1BFZnU2SlVXdTU5ckl2dDZ0Z09mMERWTC1CZ2pCOVJlOGNWUE1KaVJ2TFhzcUhqR0ttZnVxU3pHUFRJMzYwelRLX2NKRVZFUlplTHRaYlNxdHFsbXBfeXRHU0ZlS0lxdVJmUU9UVnpnZk9JeG9mQmpOQ1pfSHB3bE42RGFobXZPVEdXenhuc2NWR3lVUDh0dUFVWTk3al8yZGpuYUc4clQ4dmIzcjJrNlJjalR1c25EYWZuQ29jQUtza1E4ckYxLS1ZeGEwdy1tN29oV01qODNoWE96UF8zWVRsSzF3UkE?oc=5",
+      "source": "News.com.au",
+      "publishedAt": "2026-11-17T08:00:00.000Z",
+      "summary": "",
+      "categories": [],
+      "relevant": false,
+      "score": 5,
       "spicy": false
     },
     {
@@ -1121,6 +1276,19 @@
       "spicy": false
     },
     {
+      "title": "Temporary Graduate (subclass 485) visa changes: new family member rules from 13 November 2026",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQanJZa2FSQnVsWGhscUF4NFQ5bDROSjZhV19KckJSNGRhcEJ2U29hZkZKVjdpei0wMjdzWWxxOUl5UzdmNEs5cEt0bzZKNU1kZkw5cUhoc1Z6SU9sQ0pfdktoNE5SM1lwR1llTHYwUFBlWUxxNXZMdTZpa2xMMm1Rd2VyWkxmcXhyeS1YSXJQZXhITUZzdW1jQkt5MzN6R0dtMjJxV2FMcnhFTXhSMmhldm9rdEhqV1BJbTR0ZHBn?oc=5",
+      "source": "Ethos Migration Lawyers",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "summary": "",
+      "categories": [
+        "Visas & Migration"
+      ],
+      "relevant": true,
+      "score": 0,
+      "spicy": false
+    },
+    {
       "title": "House price falls haven't made homes more affordable, inquiry told, as banks grilled on profits",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3EwYjVzZE03ZUtodnUtTUFvSWUtRGpjbFFMSUs2RFhUYXhCQkV3dmQzT2E4RjB3Q2NDUkg3NXJ0YWRuNlctNFUtaXZwV0dNZm52T29adXdVZm9EckxuSDNPSkRvSklyZ2JLSkJwakE3QTAyVXNZdHZpazczRHgzbzZCTUdFNDVXeDlydHFKV1JsblFpWElxY3NmblY4S09RYzV6Um4xXzJFaTZnSjRqbGZSVnJkNnNsVlE?oc=5",
       "source": "SBS",
@@ -1134,16 +1302,29 @@
       "spicy": false
     },
     {
-      "title": "Labor leaves Treasury out of the pink on tax proposals",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQSTZsNHZ6SzRibUNsLVlvS1dQMHBnUnh3VkpoZ0p3TTgwUUp5MGZtN0tYRWpBUUhlRDdwZ2ZSSDZVbTFhWVhDT2dTTDJxdERFUm5PRkFDaTNMMDByMGtpMGhoclNGRm1MQTBRTnRKejBvQVNuQUc4cWRsQkxBZ0lMaTdpV1hjZXI2eFBpYjBNS0RnUGNjbzNSR1JhalF0enZMcW83Y1I1VktFRzJwWDNfZWtfUUdOMmUzVzRacXVZOV9mQmM4bUc0R1BoYUJ6WmdEaEhIZUg3VTc2QldyLTRodkxiZERfYlY2WGdPbXJUelMwRTVwdDN4LS16TE5BeVgzSF8yQ2JkbXczVksxOWc?oc=5",
-      "source": "The Australian",
-      "publishedAt": "2026-11-10T08:00:00.000Z",
+      "title": "Immigration weekly update: November 12, 2026",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMUE1TXp1S05EUjZIOEdNcEZ3ZnFyNm80RmJ2WFNNXzNlTVlaNUNma2RYWGpNOUV6WFhVU095am92TEVpZmZwd0piNDBlT2pTcVg5ZV9yRFJySkJrQWpFSGxnTjFmYW02ajlzNFpERHoteW9lSkFENVVmMEVIY0FYYWcwRkxKU09LY2Q5Wm9Hbi1iMDg?oc=5",
+      "source": "Crown World Mobility",
+      "publishedAt": "2026-11-12T08:00:00.000Z",
       "summary": "",
       "categories": [
-        "Tax"
+        "Visas & Migration"
       ],
       "relevant": true,
-      "score": 3,
+      "score": 0,
+      "spicy": false
+    },
+    {
+      "title": "Thousands of Aussie drivers eligible for new fuel discount in significant cost-of-living relief",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOY0M0alllQndHTmlOalg4a0UtVDZ3WmJ3VG5tU1o5ZmVZYmpHd2N3S1IweWhRY2JIcE8xZ2NVelRjNmFndC1BcG5ONWN6c2QtTmxkS25NbHFhRENHa3FnNzI5SmRZeVlwbUFvY3daZUJNcU5TZmF2MWpiZXFVOGpnQ3hWQ0ZHODl5Sm5ZTUlCWXZPMVAyVEY2M0E3RGE3eTc5TUJVQUw1bHJoS3V6cHd4cGl1R2U5WXpaY2ZPb0lvaG5nbjBwTzdFTWFvd1FScVJVLUE?oc=5",
+      "source": "Yahoo News Australia",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "summary": "",
+      "categories": [
+        "Cost of living"
+      ],
+      "relevant": true,
+      "score": 2,
       "spicy": false
     },
     {
@@ -1182,19 +1363,6 @@
       "spicy": false
     },
     {
-      "title": "The Missing Link in Australia’s Housing Affordability Debate",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmM3eUFmMUQ5eWJ4TFAzVHlFcmgtUWhNRXI3cjVRYVp0TE52OVljdktYajlScUdId0w1anpfMHlTRHZ6a05WTk1TNl9wWW1MZW0xODFCVGFKVXNfYkp0UEZoRjI2OXV3Y0Nmb2t1VWxsZTZYUXpadFZZaTJ5dEd6RGFScS16RUQtNEx6UjF1bDZrMWtYNTM1Y3Y5MmU2c1FQeEtkLWFsYjVmTU0?oc=5",
-      "source": "Medianet News Hub",
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "summary": "",
-      "categories": [
-        "Housing"
-      ],
-      "relevant": true,
-      "score": 0,
-      "spicy": false
-    },
-    {
       "title": "Australian miners rail against looming tax changes",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fS25JeVlRTE03OVFYUG1kNmVfckIxdFBHZmFBamtTdEFmUkhrTlRJZDZfT19SbXJVSjcyM2hrYzdObWhxUUJrYl9xV1ZBVktBR0FyWEVTVUFsODlxemtDYUIzSHF3aFFhNkpjVUZwa0swMVNWYTRULV9iLWZYcDg?oc=5",
       "source": "Mining.com",
@@ -1208,6 +1376,30 @@
       "spicy": false
     },
     {
+      "title": "Labor coy on cost of living relief amid desperate calls for spending cuts",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNcUtFeFpBbVQ1TTQxWDdqa1RoQkJzcl9fcmhtM1BhcEZzT3hSc0ktQk54WnNmbEJGOE1xdVN6dEdjQnkwb2luRzFJd3R6bE12WkFPdS1ReF85Z3BNZmYyenFiX1JJamZqZ3ZBeFhWMzR3d01tajU5TEtYZWhEOHRqNEtENU96V3JSLW1MM0dXTE5pT1g0elBQNzJuenB6YU5kd1VNak94S1lwd1dFSUI2YmhEOFVBeVo0WVBZSVloT0t2cGNsZkxYYzcyUFVpUGwwTENQM0hCQU5ycjB2djMtY0g5SDQzeFNqa0VPTlYwVWxkaVMwM0szMklPa0llNjR1d1RScnBfSkZtQTNQVGl0Y2Vnc3lTVHljenY4Vkt1cFo2eTktTzVtQ3hSNNIBsAJBVV95cUxNMGZjcEV2Z0pFUnJFdGREQXUxd1kxN2hGUW5yVkRGVUZjUUNZeWFwY2FoNlVGZE5laGlHQlJGVTB0ZnFrNjFOQ2ZGWUpJYkFaN0l5ampXN1BJdmpSbGhFRHRacXVFVmtoS095RGJDYnE4R1U3RjhjQ1Y5Qm1VUDY3MHBLY2R0VkVlb1kwRFpoZUpCMFJaTmJ3SEVzUEl5dVpQV2phek9aY0Frc2cwR0hhdE1PUDlIRE9XTFR1TXo2VFJHRmExY0NjYXFaOXRyd3JzZVNMSzBMZ2o3MjZMZ1VadXRxTmtsLWxIcmw5S20tanhWNVQ2WWhqQ3JrbTYya1RUSHRvd3VNdHJ4TlZ1cjBtc0JJUko2Q1ZWbmZvUEx6VTAzcF9vNTh5QWttNHpBbmMx?oc=5",
+      "source": "News24",
+      "publishedAt": "2026-11-08T08:00:00.000Z",
+      "summary": "",
+      "categories": [
+        "Cost of living"
+      ],
+      "relevant": true,
+      "score": 4,
+      "spicy": false
+    },
+    {
+      "title": "Major budget shake-up on the cards as PM faces pressure from all sides",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPZ0p1YjBDZjVrVmtfUml5YTRlMzJwd2RrVHR3ZDYydi1KRG44U21PMmF6WFE4ZEZnc2UwSlpPWGpnU2pyb0pBbUV0cGhtVG5IQ0E0c0dPZEs5NXlEdmdGRDlQVmJDUXRteU5MTFlEdl9BdTZ1US0tNUpZbWFVWEtrd1Q2MG9GRS1jZXBjUHBWbmRONlBnREw5NWY3M0NrVHBEY1E3RXRwanhoRjN0X3o2b2ZSaXNvVm1jMlpzTFh4azg0N1MwUl94NkNaYU01ZklQUE1TUWhwRnY5SkxhNkMxYnZIdzlMR3FycWUtZkhlRkFpT3lULWtRRG85Ql96NmcyX2p3UXZNaUNJV3RreUxQb1UydGlnUkZSZ2padzRVb1nSAaYCQVVfeXFMTVpHUWI2RXJnZDFacm1EdjR6ZG1ISkJvSGpOblFrVkt0SlVUWTVnVExkRk1rblRlZndad0Z3bE5RYWVEMDFDUTFOalBIemNqcDZrckc4czNkSFNLNHZZR3hMY2tYbE5jQWg5N282eUFyZkdVSC1vQ25zLUcxeGNVX1hxcEc1UU9WTTBXZEo4M0JHZG9leTdSdXBsdGUtWGlka2h1RUZqM3hVX1c0UlVzQ1lTdmJTN2N0aVE2Y1NnSWhoQUVva1RfWmRDZWo0bjd6bGdqSWtLMlBuazF3c0dyMnN4cmlyTHl3c3V3b2ctZTE3MVRfYUJGd3htX09Md2JBLV8zOVc3VTBmanFTbjMyZGhpOXBhZTdoRURZelBxZEozS2h5VUdB?oc=5",
+      "source": "News24",
+      "publishedAt": "2026-11-07T08:00:00.000Z",
+      "summary": "",
+      "categories": [],
+      "relevant": false,
+      "score": 0,
+      "spicy": false
+    },
+    {
       "title": "Fresh ideas, stat! Chalmers’ productivity policy SOS",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxON1VFNVJ2T05zSGhyRWNRQ05EQ0VHR2QtcmR6UXdtZnBRelFMdlhxUXhYSlM5SEphVzFiUW9WQkk1RHFjQW8yc2Fob1BiZ3gwckVTNTcwa0hkMVluQ2JjUVEzdXBialVwc0xFdE0ycFdLN1hsaU9OWFhTUkRYZkFOcDR3dGp5LVdfWDB4V3BHTWtzRDhDUWlNblNYV0R6S1JFdFdOdFpid1BYS1l4ck8zQVY3eUtuT0R0YVJKZnpGa1VLRGg3aWw5bGwwM1VyQnNWUVdLZHJUSjRXWGJia2xacFlnQ1phMFBHOUV2cTd1UmtsWXlKZzNHRmNTQnRZY3FK?oc=5",
       "source": "The Australian",
@@ -1215,6 +1407,19 @@
       "summary": "",
       "categories": [],
       "relevant": false,
+      "score": 3,
+      "spicy": false
+    },
+    {
+      "title": "‘I’m not asking for special treatment’: the would-be migrants waiting to start their new lives in Australia",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVG50aXotYjBGZ19hQkNVMWNmdURtMmgwenRnYkJRMTJ2MFM2MDUyWTFMRTFEcF94TUQ2UGcybWV2RVY4U2wtT0NTaENDbDBaV3ctck5HTW1OdVpST0loX0JPZVVhRUI5UEJvSUFLWnRybGdtOGxaSkdGdnJycW1NLUNFU2FQSjRLbHhIdS1QTEVVZ1NaRXowM3QyQzFlVUhTd1drOTNLNW44OHFra2hJY09STlAtTmgtN2pPMXRrNDhtTzdJZUk4?oc=5",
+      "source": "The Guardian",
+      "publishedAt": "2026-11-06T08:00:00.000Z",
+      "summary": "",
+      "categories": [
+        "Visas & Migration"
+      ],
+      "relevant": true,
       "score": 3,
       "spicy": false
     },
@@ -1288,211 +1493,6 @@
         "Tax"
       ],
       "relevant": true,
-      "score": 0,
-      "spicy": false
-    },
-    {
-      "title": "Chalmers promises to be 'helpful' on inflation but rejects blame for rate hike",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa1FoVktTOWtqdy0wajJuaXlJWDgxUGFPbW5zWFk4SzBLV2NEVXY5VmJXZnhINFltTHJwY0FqTk5pQ3NKRWhYTl9JMkx5X3l2VVdWaV95TzBlODMwc0xpSmphNVlwcmRManFFMlBmRzQ4Rll4dnh6ZHVwazNieWlzUm8tNWpqOG85bkh3STVlZW1yb19wTGQ3Z0VLTWFyT2trOTh6S1IyQmlIeWZ1?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "publishedAt": "2026-11-02T08:00:00.000Z",
-      "summary": "",
-      "categories": [
-        "Cost of living"
-      ],
-      "relevant": true,
-      "score": 7,
-      "spicy": true
-    },
-    {
-      "title": "Sydney housing market has reached a new low. But are homes affordable?",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOWVGVl80cFJnb2RsSlA5V1UzaHBHZnVUNl92ekcxbU8zdXMwYVZuWUNwc0NVZXdFXzlVOU5jUGNhS1lxNVlpUGhPVFF5U1FtMFl1R080emxoVEZ4UzltendUME90alZPM3BuLUk1OWxqZ3Bja3NGbk5NOGFVYlRYOGFkTVg2d1B1UzN3Ui1QeVJheThOOWdLZFh6YldfZmRVSFdZQXZLTXN5aHFmU0RNMFVmaXM?oc=5",
-      "source": "SBS",
-      "publishedAt": "2026-11-02T08:00:00.000Z",
-      "summary": "",
-      "categories": [
-        "Housing"
-      ],
-      "relevant": true,
-      "score": 3,
-      "spicy": false
-    },
-    {
-      "title": "2026–27 Australian Federal Budget – Implications For Property Development And Investment",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYXRCUEkzM1lFVHF0Q1JSM3hWbU03c293T2FjLWZXVk5mZHNVU1I2ZTBxUUVabjVVQWp0ZUVVMUNleFU3WFNiS2NlaHdPU3hKRFFHTWRTcXQxYVBtUHB3TzdFUzNyN1U0Q3pXcHR0UEJEYzNpLTI1ZHhKZW9wejZNNG1MVDB1MGh4SndKc1Z3cWxLVXlOTmhUNmxXMERtcG9yTV8zU0xCb0pPaHJTZVNGX2IyU242MUpvdWszcjdjWk5MWFBRMmpFbktoS0Fta1NIekN0MQ?oc=5",
-      "source": "Legal 500",
-      "publishedAt": "2026-11-02T04:09:25.000Z",
-      "summary": "",
-      "categories": [
-        "Housing"
-      ],
-      "relevant": true,
-      "score": 0,
-      "spicy": false
-    },
-    {
-      "title": "Federal Budget 2025-26 – key tax insights",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0ZWRmxLV1ZqRzFNMmRnTW9lRFFjSVphRVdQazRJZkFaZ0hTczB5Yy1wYkJPX0pKUkRIUW1xYjc2eUItV3ZTWi1WX2kycHhFVDNMbzVIN1RpODJUQXlGQVpKcG1vY1FhYWM0SVNVZFlZbjNoVUxyR01TYVA2Z2Q1M3BVMk9GbDVWekQ2Z3FzZmJXLWdzVnhtbFNheTI2WC03cXhF?oc=5",
-      "source": "Legal 500",
-      "publishedAt": "2026-11-01T17:28:30.000Z",
-      "summary": "",
-      "categories": [
-        "Tax"
-      ],
-      "relevant": true,
-      "score": 0,
-      "spicy": false
-    },
-    {
-      "title": "Opposition senator says replacing Jim Chalmers would be ‘good for Australia’ as pressure grows on treasurer",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeW1MajQ5TGdlZVkyRDhnM3ZVWVJYcF93VWhhSjVnWEN0S3MyU1dYODY2SW16UW9RWEtsT0UxMFdTV0NJcDhPWng3LUZCYVI5cjlMSnUxQk8teVNJVmFOSnFEZXlwMGNLVDEzV2FaQjhKcHMwaDlwODZ3WHY0d0kyUHZmaGctUjlPVEhva3lhUGlBMDZwYnItelRPS1NyUUQ3bGNkbmFDVFhNLUFGdnFqT3R1U3J2cEcwdWNNWk9nQmEtazdMNFA3c3ZsQ19DeGlyLVFEbFNQUGRScU1zSFE?oc=5",
-      "source": "Nine.com.au",
-      "publishedAt": "2026-11-01T07:00:00.000Z",
-      "summary": "",
-      "categories": [],
-      "relevant": false,
-      "score": 0,
-      "spicy": false
-    },
-    {
-      "title": "GST And The Sale Of Real Property",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcnJVYThMQXRjVmhHX3dYSGpMVGx1MllEVVhqRjd6bzNwOExrQkVkN2NqRlRnYmdBbXFfenFOclNaS05pa2xlUTA4bjc0S2NoX2t6c1hRM04xZUYxVWhWX2t1dEZjNFVuQ244TUdqNU1pNTBFSU95YnBKT0VLTUxwXzFtc0ZidnNiV055SnFB?oc=5",
-      "source": "Legal 500",
-      "publishedAt": "2026-11-01T06:52:55.000Z",
-      "summary": "",
-      "categories": [
-        "Tax",
-        "Housing"
-      ],
-      "relevant": true,
-      "score": 2,
-      "spicy": false
-    },
-    {
-      "title": "Federal Budget 2026-27: What Investment Fund Managers Need To Do",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT083a0FlaGcybXpLcGtuQUtycWF5cXJDTXJYRUpzbmg4NEswM1YwVS1XZzN4aG5Sb1loVmZXNWxiYjV2cEc4ejlzZEYzeExvRGh0YV8wX3VTRHBJNHBvdnhJSFdSQTVkckJPT1FQcGl1c1R2UjVjZVl4VXhhQkplYXhBaERsNS00Z3RsZ3BjVHQ0VzFXUFBuV1p0SEl6RmpVbTl6TWVqbkFQbi1EdXVVSUFsWklWUWVCSHhkakNFNGVmaDliRUJ1YVZ2cw?oc=5",
-      "source": "Legal 500",
-      "publishedAt": "2026-10-31T09:55:21.000Z",
-      "summary": "",
-      "categories": [],
-      "relevant": false,
-      "score": 0,
-      "spicy": false
-    },
-    {
-      "title": "The Wait Is Over… Or Is It? The 30% Minimum Tax Exposure Draft Legislation Provides Answers, But Questions Remain",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRUdhYlZkbml4R3JKX0pmVHFJV3FlRGZleU9DN21kWDBnZmozU3lwZTBpdG9jNzBDM09ZSnRlQnJPMHFUM0N4Z1dEd1ZuVWRtZzhCN3BnRk53NzNHX19uT2J5c2pvbDM4bnJqYnBOeGlRR3pmRU1hbHFfdkd3UkJNQy01OXFseHd5OTJOVmNOZWtyUExhTnBfWGFLcVQwMkZqNkR3bkdHaERYenMtYnlZbkJNY0o3V2tVUFNxdXgxWUhpUmlzOHdjOVdhQ3E4U3NBdWoyeWZqYWxTejVUUndxRnFCUURqVTh5YW5UbW5WcDFTaDRqUkFMeFkyb3ZBc28?oc=5",
-      "source": "Legal 500",
-      "publishedAt": "2026-10-30T10:11:14.000Z",
-      "summary": "",
-      "categories": [
-        "Tax"
-      ],
-      "relevant": true,
-      "score": 3,
-      "spicy": false
-    },
-    {
-      "title": "Slash public service to reach surplus, ex-Treasury boss tells Chalmers",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHUwNWFqTV9GMFpBdzVZWThZQzhMUWNkeldvaWY2SlVZZFk1b0NHTzRMM3BLdGdiQURGeldsdzRpdnpFQ3lXOEZhdmZsWU5MNTFMMlN5SFlmV1g4bjdQcVBBRkU0XzZQT1RMOHFYOXlZd1FrdWhWZXJ1X0U4azNyeWNZTlFteVMyRVdlSVM5ZEMtQUhRT0hBWFpnaVhlaW5XcFcwQndIazZKbWZUelNCY2M2OF9IWDRLaFh1Nw?oc=5",
-      "source": "AFR",
-      "publishedAt": "2026-10-30T07:00:00.000Z",
-      "summary": "",
-      "categories": [],
-      "relevant": false,
-      "score": 5,
-      "spicy": false
-    },
-    {
-      "title": "‘This really is Albo’s cabinet’: How the PM’s razor gang hindered the treasurer’s saving plans",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRWZUdkFUUmwyQ0ZfN3MwdWNLZXprUnM4SDc0d2xMaDN1eHM1cFpLMTlGMmFxQVlZZFFCcGVnY0RYZW94S3preVhoTGNnYml5eWhtbVRzQ05jS3IxRGJLWjlqU1dHLWNNYVJsaTJLTFhfU0c4MlpaaEs0NFd4R2hPVlduOVA2MnExZ09iZmtlYjRYb2hNdjNuRUxmTHpQWjFTalJ1WXBYQVNvOW9kREhQMHlXVDJzbWdKcGtGaGVQRkdoTEpjZERTVEJ4N3A3V29GcXNrNlVMQ1FMZVg0OEx1eGktT2FUVGs?oc=5",
-      "source": "SMH.com.au",
-      "publishedAt": "2026-10-30T07:00:00.000Z",
-      "summary": "",
-      "categories": [],
-      "relevant": false,
-      "score": 0,
-      "spicy": false
-    },
-    {
-      "title": "Australia’s property tax changes are already backfiring – and renters could pay the price",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaUFSb2VtN0VMcTE5cFNHWldUUXNBQ1M3bGswRDZYRVpuR0JhNVlSNFZka0d1QlV5N251TDNiWUNJclBUOWV1RkxKSDVQNFlwZE9iWXNqY2wyWnYyVWgwUGhnVDdhX2NwNGsxanRIR3FGSDBMUVZMX3NEMlkyZzNLZkloWFVRQTZuNG9CbldPWldBQ3ZOQU9UQVdra3lCSExabzhGbzFWbTZIQ0JjSXVwWUNMbkh1TWtZ?oc=5",
-      "source": "Property Update",
-      "publishedAt": "2026-10-29T07:00:00.000Z",
-      "summary": "",
-      "categories": [
-        "Tax",
-        "Housing"
-      ],
-      "relevant": true,
-      "score": 2,
-      "spicy": false
-    },
-    {
-      "title": "Chalmers lowers expectations for fuel discounts after high inflation result",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS2xhMi1NNnNVUWNIZE01Slp1SFdhNW5zVzdwZ1NmelJDWnpNdC14RVJWVUJObC1pVUV3ZVVrLWlRb3JfemhqQzdaTm5aaGFpb2x1QnlIMWhyRVJtYmlZVmpkaU9zcWVJZklqT1dWVU9GX2E4Nm83ZklUdGhJSmJkOHpIbXA1MzBJWDAxWnUyNHlpSDJad25fcF84NGhHZEpSLVQ1dWF1NzRLZVVBQWVv?oc=5",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "publishedAt": "2026-10-27T07:00:00.000Z",
-      "summary": "",
-      "categories": [
-        "Cost of living"
-      ],
-      "relevant": true,
-      "score": 3,
-      "spicy": false
-    },
-    {
-      "title": "What would you cut? Chalmers challenges critics of government spending",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb1hUZ0RDZ3ZueTFxeEFJa09fUlpKMVJiQ0s0QmxNQmJ4dWdhbnNKOXpManM1Sm5IdXFxVC1kcERtQ19PMlB3VTN0X0hjT1JMd2h3V2xHdXBoVFk3WW1OZTNYd3UtQ3NKOGlwVkRRTlc3QnpXSzh2NEZLVGR3S3U5ZEszd2dPWmgyRE9wbDRDN3JScDZLbUVPRHVHdHQ2V2NreUlYYzRxVVVVZl9nN0dlRGlmLWlrYzlaM1ZDak1ZS3NwOWlnWGpyVUxn?oc=5",
-      "source": "SMH.com.au",
-      "publishedAt": "2026-10-26T07:00:00.000Z",
-      "summary": "",
-      "categories": [],
-      "relevant": false,
-      "score": 2,
-      "spicy": false
-    },
-    {
-      "title": "Jim Chalmers forced to downgrade Australia’s growth forecast, warns of higher unemployment",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNNmVCMGhWVEZPQ3FxSVZoUkZaWUxFZ2tpcGpQU1JpX2d2Z3RhbzYwbFhHRU1Ub3U2eUwxX2xmaEpDTnBKcHdiMTlZT3h3NEdJdTZlTFdXd1N6VEhrTV9STExSNHJYSkkzYW85aXlRN3dpNTVBajFsVG9ZQXk0YXdwdVN6dnJBaXllR1NkOVQ5RkhIWEN3dUttWDMxajJZWlhIQ3Z4SG1zQWFjb2JvVGI0dGZNNlhxbFFZaDJLUU4wSjZoVVZZaWJVNjMzdmpZeVM1QUk1YWhHcS1RRlI2bTh5aThoVnlhR19sM20xWnpIcnVtZjNNQThhMnVYQkFZc0hQVU1CTFZuNklCN0g3VjNpMjdIUEVQM181TnJ6UnpKNkNNRk8wc1BKdGMtclrSAbICQVVfeXFMUDkzUHM4ZXZyNWU0czRaZUFhRW05ZEI0dHh5WktmeWxkZ0o4aWJ1Z3lheGdoWllQRDl6UUljTW0xRlVUb3FpOGE4d1I1SXNXcktHTGg0Q3NlTGFPSXVDTkZFSUpJWFdDczd5S0F3U2ZsNlpQc0hGbWRycEI2N3J2WmJEOFFqNk1RMloyU2pFcDZJdW1aZEwyNm81aV9ITFM3NTU4Y3ViclRxNkFKdzhuaS1TNUd2WXQ3RUdBdmRFM1gySk1BUUNQaEtwN0ZmN3BvbzhqcFJiSHRPeGhhcXJlWVk1M3ozRXllbG5NUGI1S2NXaDZhVk5ndi15YXI3THppZjB4LUNaeVNJU3ZPSXJGOEdHcTZib1RTMzFLZnJkQnZNWDVUSTVZdERxNkIzTWJSWnVn?oc=5",
-      "source": "News24",
-      "publishedAt": "2026-10-23T07:00:00.000Z",
-      "summary": "",
-      "categories": [],
-      "relevant": false,
-      "score": 2,
-      "spicy": false
-    },
-    {
-      "title": "Treasurer Jim Chalmers warns Australia is facing slower growth and higher unemployment",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaHd5Q2hXQXJsWVBVWGNhRDFkWDRZMUVmTXZzdi1DRlQ1NTFmeng1aXBBaHNoVXNLQ2U0ajNyU1VjREhtQ3UwUllLT2c5LU5BMkZoaHVBMFM5NWlmS29kZk9GTXdwTHgwc0tsMWtGWFJXWEhnMFpxMlBRTnczRmZwY0NtWTR2cExKSkxSLUJxSDF2OThyWkYzdEJlcmFTNTEybFdGd3JYSlZLeFhMWXRJR1ZYQThuMDdkeEQybmw1RFVlQUNDWGdsaVhKR3N1bEF3?oc=5",
-      "source": "Yahoo Finance Australia",
-      "publishedAt": "2026-10-22T07:00:00.000Z",
-      "summary": "",
-      "categories": [],
-      "relevant": false,
-      "score": 2,
-      "spicy": false
-    },
-    {
-      "title": "Economy set to worsen, with higher unemployment and weaker growth on the way, Jim Chalmers reveals",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOXBYWFdVMnB2dXFVNFdDVDN4X0ZXSGJ2eUVfSFZDM0JVbF9tV2VkS1NpYi00QXdXU1BKLXh1djl2SzIyOXRJMVRkY2VTRUp2RkZiZVRrX1hUWm1mRmFvanMwS1FaSTlYdVFkTG5Ba0I2M1RoQjdZbDc2M1NsaUNsNVU4U0tMWFFWOUplTDdFZG13aGhRZDNwaHd1bVQ4VDlubF9QVDhiRG5MUQ?oc=5",
-      "source": "The Guardian",
-      "publishedAt": "2026-10-22T07:00:00.000Z",
-      "summary": "",
-      "categories": [],
-      "relevant": false,
-      "score": 3,
-      "spicy": false
-    },
-    {
-      "title": "Rising bond yields will add billions to budget pressure: Australian treasurer",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObU5JRU9pc1d5N0oxY1MxcnlnYm1lTXVvTlhPcE5QSEkzc2pxdmp5WS1pSmxkak01WS1sT09SMTM4aHZLazNOUXhicVJnaWhoaUt5N2lENFMtaGZ5eHFPMTlWbXBFU0xCYlpOZU1vbi05ZkxIaWRjek03dldSZkN0N1haUUg1VjRIcHJvb2ZSeW5PWE44MzJtRVdQckV1ZGQ4emlmQ3F5UFl1czEzR3FHMTl1Sm1kOEVnZnNqblBtNXgxc2JR?oc=5",
-      "source": "Politico",
-      "publishedAt": "2026-10-22T07:00:00.000Z",
-      "summary": "",
-      "categories": [],
-      "relevant": false,
       "score": 0,
       "spicy": false
     }
